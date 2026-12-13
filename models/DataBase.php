@@ -8,7 +8,7 @@ public static function connection(){
             $username = "adminestruc";
             $password = "Estructura1";
             $options = array(
-                PDO::MYSQL_ATTR_SSL_CA=> 'assets/database/DigiCertGlobalRootG2.crt.pem'
+                PDO::MYSQL_ATTR_SSL_CA=> 'assets/_docs_/DigiCertGlobalRootG2.crt.pem'
             );
             $pdo = new PDO("mysql:host=$hostname;port=$port;dbname=$database;charset=utf8",$username,$password,$options);
             $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
